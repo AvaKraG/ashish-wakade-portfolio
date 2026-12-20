@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Home Tutor — a parent-focused UX/UI case study by Ashish Wakade, exploring tutor discovery, evaluation and booking.">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>Home Tutor — Case Study | Ashish Wakade</title>
+  <link rel="icon" type="image/png" href="assets/favicon-white.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home-tutor.css">
+</head>
+<body class="case-page">
+  <header class="site-header">
+    <a class="brand" href="index.html#top" aria-label="Ashish Wakade, home"><img src="assets/ashish-wakade-logo.png" alt="Ashish Wakade logo"></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="index.html#work">Work</a><a href="index.html#about">About me</a><a class="nav-contact" href="index.html#contact">Let's talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="ht-hero section-wrap" id="top">
+      <a class="back-link" href="index.html#project-tutor">← Back to selected work</a>
+      <p class="eyebrow">CASE STUDY 01 · CONCEPT PROJECT</p>
+      <h1>Helping parents find<br><em>the right home tutor.</em></h1>
+      <p class="ht-deck">A parent-focused mobile experience designed to make tutor discovery, evaluation and booking clearer and more convenient.</p>
+      <div class="ht-meta">
+        <div><span>PROJECT TYPE</span><b>Conceptual UX/UI design</b></div>
+        <div><span>PLATFORM</span><b>Android mobile app</b></div>
+        <div><span>ROLE</span><b>UX research · UX/UI design · Prototyping</b></div>
+        <div><span>DURATION</span><b>Approximately 1 month</b></div>
+        <div><span>TOOLS</span><b>Figma · Google Stitch</b></div>
+        <div><span>SCOPE</span><b>Parent/student experience</b></div>
+      </div>
+      <div class="ht-hero-screen"><img src="assets/home-tutor/hifi/03-home.webp" alt="Home Tutor home screen with tutor search, filters and tutor cards"></div>
+      <p class="image-note">Selected high-fidelity screen · All people, profiles and details shown are fictional sample content.</p>
+    </section>
+
+    <section class="ht-section ht-tint">
+      <div class="ht-inner ht-two-col">
+        <div><p class="eyebrow">01 / THE CHALLENGE</p><h2>Finding a suitable tutor can take more effort than it should.</h2></div>
+        <div class="ht-prose">
+          <p>Parents looking for a home tutor may rely on personal recommendations, local contacts or online platforms. Comparing potential tutors can be difficult when details such as subject expertise, teaching experience, fees, location and availability are scattered across different places.</p>
+          <p>The opportunity was to bring these decision-making details into a more organised discovery experience, so parents can explore options and take the next step with greater clarity.</p>
+          <div class="ht-callout"><span>HOW MIGHT WE</span><p>How might we help parents discover, evaluate and connect with suitable home tutors through a simple, transparent and convenient experience?</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ht-section">
+      <div class="ht-inner">
+        <div class="ht-section-head"><div><p class="eyebrow">02 / RESEARCH & DISCOVERY</p><h2>Understanding the discovery experience.</h2></div><p class="ht-side-note">A focused research phase combining competitor review and a small parent questionnaire.</p></div>
+        <div class="ht-research-grid">
+          <article class="ht-research-card"><span class="ht-card-number">01</span><h3>Competitor review</h3><p>I reviewed UrbanPro and TeacherOn to understand how existing platforms support tutor search, comparison and contact.</p><ul><li>Search and category organisation</li><li>Subject, class and location filters</li><li>Tutor profile information and trust cues</li><li>Contact and registration barriers</li></ul></article>
+          <article class="ht-research-card"><span class="ht-card-number">02</span><h3>Parent questionnaire</h3><p>I gathered responses from four people through a short questionnaire to understand how parents approach finding a home tutor.</p><ul><li>Personal networks and local contacts are common starting points</li><li>Finding a suitable match can take time</li><li>Subject, grade, fees, location and schedule matter</li><li>Trust and teaching experience influence consideration</li></ul></article>
+        </div>
+        <p class="ht-caveat">Research note: The questionnaire involved four responses, including one respondent who had not personally searched for a home tutor. These findings are directional and should not be treated as representative of all parents.</p>
+      </div>
+    </section>
+
+    <section class="ht-section ht-tint">
+      <div class="ht-inner">
+        <p class="eyebrow">03 / KEY INSIGHTS</p><h2>Turning observations into design opportunities.</h2>
+        <div class="ht-insights">
+          <div><b>01</b><h3>Discovery can feel fragmented.</h3><p>Provide a structured way to browse tutors and narrow options by subject, class and location.</p></div>
+          <div><b>02</b><h3>Parents need to compare more than names.</h3><p>Bring experience, qualifications, teaching approach, ratings and fees into a consistent profile format.</p></div>
+          <div><b>03</b><h3>Location and schedule affect suitability.</h3><p>Make relevant location information visible and allow parents to request a preferred time.</p></div>
+          <div><b>04</b><h3>People need value before committing.</h3><p>Allow guest browsing so parents can explore tutors before registering to bookmark or contact them.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ht-section">
+      <div class="ht-inner ht-two-col">
+        <div><p class="eyebrow">04 / DESIGN GOALS</p><h2>What the experience needed to do.</h2></div>
+        <div class="ht-goals"><div><b>01</b><p>Simplify tutor discovery with clear search and filters.</p></div><div><b>02</b><p>Present useful tutor information consistently to support comparison.</p></div><div><b>03</b><p>Let visitors browse before asking them to register.</p></div><div><b>04</b><p>Make the availability request and booking steps easy to follow.</p></div></div>
+      </div>
+    </section>
+
+    <section class="ht-section ht-tint">
+      <div class="ht-inner">
+        <div class="ht-section-head"><div><p class="eyebrow">05 / USER FLOW</p><h2>Mapping the parent journey.</h2></div><p class="ht-side-note">The flow focuses on how a parent moves from discovering a tutor to confirming a booking.</p></div>
+        <div class="ht-flow-steps" aria-label="Parent journey from tutor discovery to booking confirmation">
+          <div><span>01</span><b>Discover</b><small>Browse or search tutors</small></div><i>→</i>
+          <div><span>02</span><b>Evaluate</b><small>Review tutor profile</small></div><i>→</i>
+          <div><span>03</span><b>Request</b><small>Send preferred availability</small></div><i>→</i>
+          <div><span>04</span><b>Wait</b><small>Await tutor response</small></div><i>→</i>
+          <div><span>05</span><b>Review</b><small>Check booking details</small></div><i>→</i>
+          <div><span>06</span><b>Confirm</b><small>Complete payment</small></div>
+        </div>
+        <p class="image-note">This simplified journey reflects the corrected parent flow. The tutor entry path is outside the detailed scope of this case study.</p>
+      </div>
+    </section>
+
+    <section class="ht-section">
+      <div class="ht-inner">
+        <div class="ht-section-head"><div><p class="eyebrow">06 / PAPER WIREFRAMES</p><h2>Exploring layouts on paper.</h2></div><p class="ht-side-note">I sketched early screen ideas to explore content hierarchy, navigation and the key information each screen needed to communicate.</p></div>
+        <div class="ht-paper-grid">
+          <figure><img src="assets/home-tutor/paper/paper-welcome.png" alt="Hand-drawn welcome screen concepts"><figcaption>Welcome screen explorations</figcaption></figure>
+          <figure><img src="assets/home-tutor/paper/paper-home.png" alt="Hand-drawn home screen concept"><figcaption>Home screen layout</figcaption></figure>
+          <figure><img src="assets/home-tutor/paper/paper-tutor-list.png" alt="Hand-drawn tutor listing concepts"><figcaption>Tutor listing layouts</figcaption></figure>
+          <figure><img src="assets/home-tutor/paper/paper-tutor-profile.png" alt="Hand-drawn tutor profile concept"><figcaption>Tutor profile structure</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="ht-section ht-tint">
+      <div class="ht-inner">
+        <div class="ht-section-head"><div><p class="eyebrow">07 / DIGITAL WIREFRAMES</p><h2>Structuring the experience before styling it.</h2></div><p class="ht-side-note">The low-fidelity screens helped establish the layout, content hierarchy and progression between key steps.</p></div>
+        <div class="ht-screen-grid ht-lofi-grid">
+          <figure><img src="assets/home-tutor/lofi/01-welcome.webp" alt="Low-fidelity welcome screen"><figcaption>Welcome</figcaption></figure>
+          <figure><img src="assets/home-tutor/lofi/03-home.webp" alt="Low-fidelity home screen"><figcaption>Home and discovery</figcaption></figure>
+          <figure><img src="assets/home-tutor/lofi/04-tutor-profile.webp" alt="Low-fidelity tutor profile"><figcaption>Tutor profile</figcaption></figure>
+          <figure><img src="assets/home-tutor/lofi/07-booking-details.webp" alt="Low-fidelity booking details"><figcaption>Booking details</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="ht-section">
+      <div class="ht-inner">
+        <div class="ht-section-head"><div><p class="eyebrow">08 / VISUAL DESIGN</p><h2>From structure to a clear, approachable interface.</h2></div><p class="ht-side-note">The final UI uses a blue-and-white palette, clear information hierarchy and consistent cards to keep tutor details easy to scan.</p></div>
+        <div class="ht-feature-screen"><img src="assets/home-tutor/hifi/03-home.webp" alt="High-fidelity Home Tutor home screen"></div>
+        <div class="ht-screen-grid ht-hifi-grid">
+          <figure><img src="assets/home-tutor/hifi/01-welcome.webp" alt="High-fidelity welcome screen"><figcaption>Welcome and entry options</figcaption></figure>
+          <figure><img src="assets/home-tutor/hifi/04-tutor-profile.webp" alt="High-fidelity tutor profile"><figcaption>Tutor evaluation</figcaption></figure>
+          <figure><img src="assets/home-tutor/hifi/06-request-accepted.webp" alt="Request accepted popup"><figcaption>Request accepted</figcaption></figure>
+          <figure><img src="assets/home-tutor/hifi/07-booking-details.webp" alt="Booking details screen"><figcaption>Review booking details</figcaption></figure>
+          <figure><img src="assets/home-tutor/hifi/08-payment-success.webp" alt="Payment success screen"><figcaption>Booking confirmation</figcaption></figure>
+          <figure><img src="assets/home-tutor/hifi/10-tips.webp" alt="Learning tips screen"><figcaption>Learning tips</figcaption></figure>
+        </div>
+        <div class="ht-design-note"><b>Design system</b><p>I documented the colour palette, typography and spacing rules in a dedicated Figma design-system page to keep the interface consistent across screens.</p></div>
+      </div>
+    </section>
+
+    <section class="ht-section ht-tint">
+      <div class="ht-inner ht-two-col">
+        <div><p class="eyebrow">09 / INTERACTION DESIGN</p><h2>A booking journey with clear decision points.</h2></div>
+        <div class="ht-prose"><p>The prototype connects the parent-facing screens into one continuous journey:</p><ol class="ht-journey"><li>Browse tutors as a guest or registered user.</li><li>Review a tutor's profile and save or contact them.</li><li>Send an availability request for a preferred schedule.</li><li>Wait for the tutor's response.</li><li>After acceptance, review booking details and payment.</li><li>Complete the payment step and reach the confirmation screen.</li></ol><p>The tutor response is represented in the prototype to demonstrate the parent journey. A working tutor-side interface or backend is not part of this concept.</p>
+          <a class="button button-dark" href="https://www.figma.com/proto/0R6WCjLOpIZNTOA83As50s/Project-01---Home-Tutor?node-id=104-4&amp;p=f&amp;t=hbK3GRGYWeh22DND-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=96%3A170&amp;starting-point-node-id=104%3A4" target="_blank" rel="noopener noreferrer">Explore the interactive prototype <span>↗</span></a>
+          <a class="text-link ht-figma-link" href="https://www.figma.com/design/0R6WCjLOpIZNTOA83As50s/Project-01---Home-Tutor?node-id=96-170&amp;t=Sl24Skug16TgNzZJ-1" target="_blank" rel="noopener noreferrer">View Figma design file ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ht-section">
+      <div class="ht-inner">
+        <div class="ht-section-head"><div><p class="eyebrow">10 / USABILITY TESTING</p><h2>Checking whether the journey made sense.</h2></div><p class="ht-side-note">I tested the clickable prototype with four participants using moderated and unmoderated approaches.</p></div>
+        <div class="ht-test-grid">
+          <article><span class="ht-card-number">02</span><h3>Moderated</h3><p>Two participants tested in person. After an introduction to the concept, they were asked to find a tutor, navigate the app and complete the booking journey.</p></article>
+          <article><span class="ht-card-number">02</span><h3>Unmoderated</h3><p>Two participants received the prototype link and completed the same intended journey independently.</p></article>
+        </div>
+        <div class="ht-result"><span>WHAT I HEARD</span><strong>All four participants completed the intended user journey and found the interface easy to understand and navigate.</strong></div>
+        <p class="ht-caveat">This was a small usability study. The result reflects these four participants and does not establish how all parents would use the product. Further testing with a broader group of parents would help uncover additional issues.</p>
+      </div>
+    </section>
+
+    <section class="ht-section ht-tint">
+      <div class="ht-inner ht-two-col">
+        <div><p class="eyebrow">11 / SCOPE & REFLECTION</p><h2>What this concept covers—and what comes next.</h2></div>
+        <div class="ht-prose">
+          <h3>Project scope</h3><p>This project focuses on the parent/student-facing experience: tutor discovery, profile evaluation, availability requests and booking confirmation. The tutor-facing experience—including receiving and responding to requests—was not developed.</p>
+          <h3>What I learned</h3><p>The project helped me translate a broad service problem into a structured journey, decide what information supports comparison and connect interface decisions to the needs of the primary user.</p>
+          <h3>Limitations and next steps</h3><p>The questionnaire and usability study involved small samples. Tutor profiles, names, photographs, ratings, reviews, qualifications and verification badges are fictional sample data. The prototype demonstrates the intended experience but does not include a working backend, real tutor verification or live payment processing.</p><p>Further work would include testing with more parents, designing the tutor-side journey, defining a real verification process and validating the booking and payment model.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ht-end section-wrap">
+      <p class="eyebrow">THANK YOU FOR READING</p><h2>Next up: <em>another problem to explore.</em></h2>
+      <div><a class="button button-dark" href="index.html#work">Back to selected work <span>↗</span></a><a class="text-link" href="index.html#contact">Get in touch ↗</a></div>
+    </section>
+  </main>
+  <footer class="site-footer section-wrap"><a href="index.html#top" class="footer-brand">ASHISH WAKADE<span> · UI/UX DESIGNER</span></a><span>© <span id="year"></span> Ashish Wakade</span><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

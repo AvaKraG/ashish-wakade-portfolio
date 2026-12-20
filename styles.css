@@ -134,3 +134,12 @@
   .contact-intro { font-size: 14px; line-height: 1.8; }
   .contact-small { font-size: 12px; line-height: 1.7; }
 }
+
+/* Home Tutor case-study teaser */
+.case-teaser-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center;margin-top:25px}
+.case-cta{margin-top:28px}
+.case-teaser-image{display:block;background:#e8ebe3;padding:22px;position:relative;overflow:hidden}
+.case-teaser-image img{display:block;width:100%;max-width:330px;height:auto;margin:0 auto;box-shadow:0 14px 35px #252a2018}
+.case-teaser-image>span{display:flex;justify-content:space-between;align-items:center;margin-top:18px;font-size:9px;letter-spacing:1.5px;color:#70786a}
+.case-teaser-image>span b{font-size:17px;font-weight:400}
+@media(max-width:650px){.case-teaser-layout{grid-template-columns:1fr;gap:30px}.case-teaser-image{padding:18px}.case-teaser-image img{max-width:270px}}
